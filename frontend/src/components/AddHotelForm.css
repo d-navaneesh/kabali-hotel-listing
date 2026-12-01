@@ -1,0 +1,203 @@
+
+.hotel-form-container {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 600px;
+  margin: 30px auto;
+  border: 1px solid #e5e5e5;
+}
+
+.hotel-form-container h2 {
+  margin-bottom: 25px;
+  font-size: 26px;
+}
+
+.hotel-form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.hotel-form-container input,
+.hotel-form-container textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  font-size: 15px;
+  font-family: inherit;
+  outline: none;
+}
+
+.hotel-form-container input:focus,
+.hotel-form-container textarea:focus {
+  border-color: #007bff;
+}
+
+.hotel-form-container textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.hotel-image-label {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.hotel-form-container input[type="file"] {
+  padding: 10px;
+  background-color: #f8f8f8;
+}
+
+.hotel-image-preview {
+  width: 100%;
+  max-height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.hotel-form-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.hotel-form-buttons button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.hotel-form-buttons button:first-child {
+  background-color: #007bff;
+  color: white;
+}
+
+.hotel-form-buttons button:first-child:hover {
+  background-color: #0056b3;
+}
+
+.hotel-form-buttons button:last-child {
+  background-color: #eeeeee;
+  color: #333333;
+}
+
+.hotel-form-buttons button:last-child:hover {
+  background-color: #dddddd;
+}
+
+@media (max-width: 600px) {
+  .hotel-form-container {
+    margin: 20px;
+    padding: 20px;
+  }
+
+  .hotel-form-buttons {
+    flex-direction: column;
+  }
+}
+.hotel-form-error {
+  color: #dc3545;
+  font-size: 14px;
+  background-color: #fff0f0;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #f5c2c7;
+}
+/* Add/Edit form polish */
+.hotel-form-container {
+  max-width: 600px;
+  width: 100%;
+  margin: 25px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+}
+
+.hotel-form-container h2 {
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.hotel-form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.hotel-form-container input:not([type="file"]),
+.hotel-form-container textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.hotel-form-container input:focus,
+.hotel-form-container textarea:focus {
+  border-color: #555;
+}
+
+.hotel-form-container textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.hotel-image-label {
+  font-weight: 600;
+}
+
+.hotel-image-preview {
+  width: 100%;
+  max-height: 280px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.hotel-form-error {
+  color: #d93025;
+  background: #fff0f0;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.hotel-form-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.hotel-form-buttons button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: opacity 0.2s ease;
+}
+
+.hotel-form-buttons button:hover {
+  opacity: 0.85;
+}
+
+@media (max-width: 600px) {
+  .hotel-form-container {
+    padding: 18px;
+    margin: 15px auto;
+  }
+
+  .hotel-form-buttons {
+    flex-direction: column;
+  }
+}

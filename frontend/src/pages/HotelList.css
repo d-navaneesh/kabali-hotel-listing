@@ -1,0 +1,269 @@
+
+.hotel-list-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px;
+}
+
+.hotel-list-header {
+  margin-bottom: 30px;
+}
+
+.hotel-list-header h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.hotel-list-header p {
+  color: #666666;
+  font-size: 16px;
+}
+
+.add-hotel-button {
+  display: block;
+  margin-bottom: 25px;
+  padding: 12px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.add-hotel-button:hover {
+  background-color: #0056b3;
+}
+
+.hotel-filters {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.hotel-filters input {
+  padding: 12px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+.hotel-filters input:focus {
+  border-color: #007bff;
+}
+
+.hotel-filters input:first-child {
+  flex: 2;
+}
+
+.hotel-filters input:not(:first-child) {
+  flex: 1;
+}
+
+.hotel-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.no-hotels {
+  margin-top: 30px;
+  text-align: center;
+  color: #666666;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 35px;
+}
+
+.pagination button {
+  padding: 10px 16px;
+  border: 1px solid #dddddd;
+  background-color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.pagination button.active {
+  background-color: #007bff;
+  color: white;
+  border-color: #007bff;
+}
+
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pagination button:hover:not(:disabled) {
+  background-color: #e9f2ff;
+}
+
+.pagination button.active:hover {
+  background-color: #007bff;
+}
+
+@media (max-width: 900px) {
+  .hotel-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .hotel-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hotel-list-page {
+    padding: 20px;
+  }
+
+  .hotel-list-header h1 {
+    font-size: 26px;
+  }
+
+  .hotel-filters {
+    flex-direction: column;
+  }
+
+  .hotel-filters input {
+    width: 100%;
+  }
+
+  .pagination {
+    flex-wrap: wrap;
+  }
+}
+.success-message {
+  background-color: #d4edda;
+  color: #155724;
+  padding: 14px 20px;
+  border-radius: 8px;
+  margin: 15px 0;
+  border: 1px solid #c3e6cb;
+  font-weight: 500;
+}
+/* Listing page polish */
+.hotel-list-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.hotel-list-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.hotel-list-header h1 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.hotel-list-header p {
+  color: #666;
+  font-size: 1rem;
+}
+
+.hotel-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.hotel-filters input {
+  flex: 1;
+  min-width: 180px;
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.add-hotel-button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: opacity 0.2s ease;
+}
+
+.add-hotel-button:hover {
+  opacity: 0.85;
+}
+
+.hotel-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 30px 0;
+}
+
+.pagination button {
+  padding: 10px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  cursor: pointer;
+  background: white;
+}
+
+.pagination button.active {
+  background: #333;
+  color: white;
+  border-color: #333;
+}
+
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .hotel-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .hotel-list-page {
+    padding: 20px 14px;
+  }
+
+  .hotel-list-header h1 {
+    font-size: 1.7rem;
+  }
+
+  .hotel-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hotel-filters {
+    flex-direction: column;
+  }
+
+  .hotel-filters input {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  .add-hotel-button {
+    width: 100%;
+  }
+}
