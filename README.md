@@ -187,3 +187,4 @@ Hotel coordinates are displayed using React Leaflet and OpenStreetMap tiles.
 ## Author
 
 Built as a full-stack hotel listing CRUD project.
+
